@@ -1,4 +1,4 @@
-const CACHE='front-tuck-shell-0.9.16.1';
+const CACHE='front-tuck-shell-0.9.16.2';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['index.html','front-tuck-logo.png','front-tuck-icon.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'}))))));
